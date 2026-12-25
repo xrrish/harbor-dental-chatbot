@@ -10,6 +10,10 @@ A support chatbot that answers only from a business's own information and shows 
 
 > **Preview only.** This is a personal project, so the source code is private.
 
+## Example
+
+![Two questions, one in English and one in Indonesian, each answered with its source](docs/conversation.jpg)
+
 ## How it works
 
 1. The visitor asks a question on the page.
