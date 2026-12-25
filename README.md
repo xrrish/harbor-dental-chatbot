@@ -1,3 +1,5 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # Harbor Dental chatbot
 
 ![The chatbot page next to its four-step explanation](docs/cover.jpg)
