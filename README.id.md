@@ -10,6 +10,10 @@ Chatbot layanan pelanggan yang hanya menjawab dari informasi milik bisnis itu se
 
 > **Hanya pratinjau.** Ini proyek pribadi, jadi kode sumbernya tidak dibagikan.
 
+## Contoh
+
+![Dua pertanyaan, satu bahasa Inggris dan satu bahasa Indonesia, dijawab beserta sumbernya](docs/conversation.jpg)
+
 ## Cara kerja
 
 1. Pengunjung bertanya di halaman.
